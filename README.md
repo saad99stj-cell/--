@@ -14,3 +14,4 @@ This repository contains the capstone demo notebook (`Wadi_Capstone_Demo-.ipynb`
 
 ## Notes
 - Add dataset details, setup steps, or key findings here as you update the project.
+ Machine	learning	capstone	project	developed	as	part	of	the	Advanced	Machine	Learning	Methods	training	program	at	SDAIA	Academy.	- SDAIA Academy: https://github.com/SDAIAAcademy - Course Resources: https://github.com/SDAIAAcademy/ae-201
